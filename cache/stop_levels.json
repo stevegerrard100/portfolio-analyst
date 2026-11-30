@@ -172,8 +172,8 @@
     "prev_level": 125.4254
   },
   "V": {
-    "level": 328.6122,
-    "prev_level": null
+    "level": 345.1769,
+    "prev_level": 328.6122
   },
   "PLTR": {
     "level": 108.4321,
@@ -189,6 +189,10 @@
   },
   "SPCX": {
     "level": 103.8229,
+    "prev_level": null
+  },
+  "MRVL": {
+    "level": 114.162,
     "prev_level": null
   }
 }

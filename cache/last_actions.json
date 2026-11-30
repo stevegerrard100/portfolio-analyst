@@ -3,36 +3,36 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates again with the VIX elevated at 26.8 and CPI still running at 4.1% \u2014 this combination of tightening policy, above-target inflation, and elevated fear means the environment favors caution over aggressive new positions."
+    "text": "The Fed just hiked rates for the first time since 2023, with more hikes expected through year-end, while inflation reaccelerated to 3.7% and CPI is running at 4.1% \u2014 this tightening cycle restart raises the risk of further multiple compression across your growth holdings, so consider holding extra cash and being very selective with new buys."
   },
   {
     "id": "IONQ-sell",
     "action_type": "sell",
     "priority": "critical",
-    "text": "IONQ is down 28% with negative free cash flow, negative earnings, and no clear path to profitability \u2014 this is a cash-burning speculative position that should be exited before further damage in a rising-rate environment."
-  },
-  {
-    "id": "PLTR-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "PLTR trades at a PE of 64 in an environment where the Fed is raising rates, which crushes high-multiple stocks hardest \u2014 consider trimming to lock in gains and reduce exposure to valuation compression risk."
+    "text": "IONQ is down 25% and a massive 65% below its high with negative cash flow and no clear path to profitability \u2014 the thesis is broken, so sell this position to free up capital for stronger ideas."
   },
   {
     "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX carries a PE of 46.5 with negative free cash flow, and as a tiny speculative position it faces outsized risk in a rate-hiking cycle \u2014 trim to a size you're comfortable losing entirely."
+    "text": "SPCX carries a PE of 46 with negative free cash flow in a rising-rate environment that punishes exactly this profile \u2014 at only \u00a3147 it's a tiny position, but trimming or closing it removes a drag with no real upside catalyst."
+  },
+  {
+    "id": "V-raise_stop",
+    "action_type": "raise_stop",
+    "priority": "medium",
+    "text": "Raise your V stop from 328.61 to 345.18 to lock in more profit \u2014 this 5% bump protects additional gains while still giving the stock room to breathe."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "ADBE at a PE of 8.5 with 11% free cash flow yield is genuinely cheap for a software leader \u2014 this kind of valuation offers a margin of safety even if the macro environment stays tough."
+    "text": "Adobe is trading at a PE of just 8.6, making it one of the cheapest quality names in your portfolio \u2014 this pullback in a profitable, cash-generating business looks like a genuine value opportunity worth adding to."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "GOOGL offers 15% revenue growth at a PE of just 17.9, which is bargain territory for a company of this quality \u2014 a strong candidate to add on this pullback while others are overpriced."
+    "text": "Google is down 18% which stings, but the fundamentals remain strong and this kind of drawdown in a dominant business with solid earnings tends to reward patient adding at these levels."
   }
 ]
