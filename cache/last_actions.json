@@ -3,36 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates for the first time since 2023, with more hikes expected through year-end, while inflation reaccelerated to 3.7% and CPI is running at 4.1% \u2014 this tightening cycle restart raises the risk of further multiple compression across your growth holdings, so consider holding extra cash and being very selective with new buys."
+    "text": "The Fed has reversed course and is now hiking rates again with the benchmark at 3.75\u20134%, inflation running at 3.7\u20134.1% well above target, and GDP growth slowing to 1.5\u20132.5% \u2014 this stagflationary mix means high-valuation growth stocks face serious headwinds, so tighten stops and avoid adding aggressively."
   },
   {
     "id": "IONQ-sell",
     "action_type": "sell",
     "priority": "critical",
-    "text": "IONQ is down 25% and a massive 65% below its high with negative cash flow and no clear path to profitability \u2014 the thesis is broken, so sell this position to free up capital for stronger ideas."
+    "text": "IONQ is a money-losing speculative stock down 24% with a 64% drawdown from highs in a rising-rate environment that punishes unprofitable companies hardest \u2014 sell this position and redeploy the capital."
   },
   {
-    "id": "SPCX-trim",
+    "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX carries a PE of 46 with negative free cash flow in a rising-rate environment that punishes exactly this profile \u2014 at only \u00a3147 it's a tiny position, but trimming or closing it removes a drag with no real upside catalyst."
+    "text": "Palantir's PE of 66 leaves zero margin for error when the Fed is actively hiking rates, so trim this to a smaller position size you'd be comfortable holding through further multiple compression."
   },
   {
-    "id": "V-raise_stop",
-    "action_type": "raise_stop",
+    "id": "NOW-trim",
+    "action_type": "trim",
     "priority": "medium",
-    "text": "Raise your V stop from 328.61 to 345.18 to lock in more profit \u2014 this 5% bump protects additional gains while still giving the stock room to breathe."
+    "text": "ServiceNow is nearly 48% off its highs with very weak relative strength, and rising rates make this kind of drawdown recovery much harder \u2014 trim to reduce your exposure while the trend remains broken."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe is trading at a PE of just 8.6, making it one of the cheapest quality names in your portfolio \u2014 this pullback in a profitable, cash-generating business looks like a genuine value opportunity worth adding to."
+    "text": "Adobe at a PE of 8.3 with 10.5% revenue growth and 11.2% free cash flow yield is genuinely cheap for a profitable software giant \u2014 add modestly here since it can weather rate hikes far better than unprofitable names."
+  },
+  {
+    "id": "NVDA-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "NVIDIA's PE of 9.2 with 65% revenue growth is a rare combination even in a tough macro environment \u2014 add in small increments since the valuation provides a cushion most growth stocks don't have right now."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is down 18% which stings, but the fundamentals remain strong and this kind of drawdown in a dominant business with solid earnings tends to reward patient adding at these levels."
+    "text": "Google is 27% off its highs but its fundamentals remain solid, and as a profitable cash-rich business it's well-positioned to handle higher rates \u2014 add gradually to lower your average cost."
   }
 ]
