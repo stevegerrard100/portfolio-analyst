@@ -3,42 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed has reversed course and is now hiking rates again with the benchmark at 3.75\u20134%, inflation running at 3.7\u20134.1% well above target, and GDP growth slowing to 1.5\u20132.5% \u2014 this stagflationary mix means high-valuation growth stocks face serious headwinds, so tighten stops and avoid adding aggressively."
+    "text": "The Fed has reversed course and is now hiking rates again with CPI jumping to 4.1%, payrolls running hot, and GDP growth moderate at best \u2014 this combination of rising rates plus sticky inflation means valuations on expensive growth stocks face real pressure, so tighten risk across the board."
   },
   {
-    "id": "IONQ-sell",
-    "action_type": "sell",
-    "priority": "critical",
-    "text": "IONQ is a money-losing speculative stock down 24% with a 64% drawdown from highs in a rising-rate environment that punishes unprofitable companies hardest \u2014 sell this position and redeploy the capital."
+    "id": "IONQ-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "IONQ is losing money, burning cash, and sitting as your riskiest position in a rising-rate environment that punishes speculative names hardest \u2014 reduce this position to limit damage if conditions worsen."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Palantir's PE of 66 leaves zero margin for error when the Fed is actively hiking rates, so trim this to a smaller position size you'd be comfortable holding through further multiple compression."
+    "text": "PLTR at 71x earnings is extremely expensive even with 56% revenue growth, and rising interest rates make sky-high valuations harder to sustain \u2014 trim some gains to bring this position's risk in line with the current environment."
   },
   {
-    "id": "NOW-trim",
+    "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "ServiceNow is nearly 48% off its highs with very weak relative strength, and rising rates make this kind of drawdown recovery much harder \u2014 trim to reduce your exposure while the trend remains broken."
+    "text": "SPCX trades at 47x earnings with negative free cash flow and is a tiny position \u2014 in a rate-hiking cycle, this speculative profile is a liability worth reducing."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe at a PE of 8.3 with 10.5% revenue growth and 11.2% free cash flow yield is genuinely cheap for a profitable software giant \u2014 add modestly here since it can weather rate hikes far better than unprofitable names."
+    "text": "Adobe at just 8x earnings with 11% free cash flow yield is genuinely cheap for a profitable, cash-generating business \u2014 this kind of value is rare and holds up better when rates are rising."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Microsoft at 19.6x earnings with 18% revenue growth and a beat streak is the kind of quality compounder that deserves more weight when you're reducing speculative positions."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVIDIA's PE of 9.2 with 65% revenue growth is a rare combination even in a tough macro environment \u2014 add in small increments since the valuation provides a cushion most growth stocks don't have right now."
+    "text": "NVIDIA at 9.4x earnings with 65% revenue growth looks mispriced relative to its fundamentals \u2014 adding here on weakness gives you exposure to the AI spending wave at a reasonable price."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is 27% off its highs but its fundamentals remain solid, and as a profitable cash-rich business it's well-positioned to handle higher rates \u2014 add gradually to lower your average cost."
+    "text": "Google is down 13% but the business fundamentals remain solid \u2014 as your largest individual stock, adding modestly on this pullback makes sense given the valuation reset."
   }
 ]
