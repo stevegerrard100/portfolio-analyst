@@ -3,48 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed has reversed course and is now hiking rates again with CPI jumping to 4.1%, payrolls running hot, and GDP growth moderate at best \u2014 this combination of rising rates plus sticky inflation means valuations on expensive growth stocks face real pressure, so tighten risk across the board."
+    "text": "The Fed has reversed course and is now hiking rates back toward 4%, with CPI reaccelerating to 3.7-4.1% and another hike expected in December \u2014 this rising-rate environment pressures stock valuations, especially high-multiple growth names, so consider holding extra cash and being very selective with new buys."
   },
   {
-    "id": "IONQ-trim",
+    "id": "GOOGL-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IONQ is losing money, burning cash, and sitting as your riskiest position in a rising-rate environment that punishes speculative names hardest \u2014 reduce this position to limit damage if conditions worsen."
+    "text": "GOOGL is your largest individual position and it's down 14% with bearish momentum below its 50-day average \u2014 in a rising-rate environment that punishes wobbling mega-caps, reducing this oversized position lowers your portfolio's concentration risk."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "PLTR at 71x earnings is extremely expensive even with 56% revenue growth, and rising interest rates make sky-high valuations harder to sustain \u2014 trim some gains to bring this position's risk in line with the current environment."
+    "text": "PLTR trades at a PE of 71 in an environment where the Fed is actively hiking rates, which is exactly when the market tends to reprice expensive growth stocks lower \u2014 consider trimming while the 56% revenue growth story still supports a partial position."
   },
   {
-    "id": "SPCX-trim",
+    "id": "IONQ-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX trades at 47x earnings with negative free cash flow and is a tiny position \u2014 in a rate-hiking cycle, this speculative profile is a liability worth reducing."
-  },
-  {
-    "id": "ADBE-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Adobe at just 8x earnings with 11% free cash flow yield is genuinely cheap for a profitable, cash-generating business \u2014 this kind of value is rare and holds up better when rates are rising."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft at 19.6x earnings with 18% revenue growth and a beat streak is the kind of quality compounder that deserves more weight when you're reducing speculative positions."
+    "text": "IONQ is a speculative, cash-burning quantum computing play with no profits, and rising interest rates make unprofitable companies more expensive to fund \u2014 trim this to a size where a large drawdown won't hurt your portfolio."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVIDIA at 9.4x earnings with 65% revenue growth looks mispriced relative to its fundamentals \u2014 adding here on weakness gives you exposure to the AI spending wave at a reasonable price."
+    "text": "NVDA at a PE of 9 with 65% revenue growth is remarkably cheap for its earnings power \u2014 even in a rate-hiking cycle, this valuation provides a margin of safety that most growth stocks simply don't have right now."
   },
   {
-    "id": "GOOGL-add",
+    "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is down 13% but the business fundamentals remain solid \u2014 as your largest individual stock, adding modestly on this pullback makes sense given the valuation reset."
+    "text": "MSFT at a PE of 20 with 18% revenue growth is one of the most defensible businesses you own, and its reasonable valuation means it can weather rising rates better than most tech holdings."
+  },
+  {
+    "id": "ADBE-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "ADBE at a PE of just 8 with 11.4% free cash flow yield looks meaningfully undervalued \u2014 this is the kind of cash-generating business that holds up well even when rates are climbing."
+  },
+  {
+    "id": "V-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "V sitting near its 52-week high with strong relative strength is acting like a quality compounder should \u2014 its pricing-power business model benefits from inflation, making it well-suited for the current environment."
   }
 ]
