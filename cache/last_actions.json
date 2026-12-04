@@ -3,48 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed has reversed course and is now hiking rates back toward 4%, with CPI reaccelerating to 3.7-4.1% and another hike expected in December \u2014 this rising-rate environment pressures stock valuations, especially high-multiple growth names, so consider holding extra cash and being very selective with new buys."
-  },
-  {
-    "id": "GOOGL-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "GOOGL is your largest individual position and it's down 14% with bearish momentum below its 50-day average \u2014 in a rising-rate environment that punishes wobbling mega-caps, reducing this oversized position lowers your portfolio's concentration risk."
-  },
-  {
-    "id": "PLTR-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "PLTR trades at a PE of 71 in an environment where the Fed is actively hiking rates, which is exactly when the market tends to reprice expensive growth stocks lower \u2014 consider trimming while the 56% revenue growth story still supports a partial position."
+    "text": "The Fed just hiked rates to 3.75\u20134% with more hikes expected, CPI is running at 4.1%, and inflation is reaccelerating \u2014 this rising-rate environment puts serious pressure on growth stocks and high-PE names, so consider raising cash and tightening stops across the board."
   },
   {
     "id": "IONQ-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IONQ is a speculative, cash-burning quantum computing play with no profits, and rising interest rates make unprofitable companies more expensive to fund \u2014 trim this to a size where a large drawdown won't hurt your portfolio."
+    "text": "IONQ is a speculative quantum computing stock with no earnings, negative cash flow, and nearly 50% off its highs \u2014 in a rising-rate environment that punishes unprofitable companies, trim this to a small \"lottery ticket\" size or less."
   },
   {
-    "id": "NVDA-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "NVDA at a PE of 9 with 65% revenue growth is remarkably cheap for its earnings power \u2014 even in a rate-hiking cycle, this valuation provides a margin of safety that most growth stocks simply don't have right now."
+    "id": "SPCX-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "SPCX carries a PE of 50.6 with negative free cash flow and is already a tiny position \u2014 with rates heading higher, speculative holdings like this deserve even less capital, so trim or eliminate it."
   },
   {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "MSFT at a PE of 20 with 18% revenue growth is one of the most defensible businesses you own, and its reasonable valuation means it can weather rising rates better than most tech holdings."
+    "id": "PLTR-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "Palantir's 56% revenue growth is impressive but a PE of 70.8 makes it extremely vulnerable in a rate-hiking cycle \u2014 consider trimming to lock in any gains and reduce your exposure to valuation compression risk."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "ADBE at a PE of just 8 with 11.4% free cash flow yield looks meaningfully undervalued \u2014 this is the kind of cash-generating business that holds up well even when rates are climbing."
+    "text": "Adobe's PE of 7.9 and 11.6% free cash flow yield make it the best value in your portfolio \u2014 this kind of proven cash-generating business tends to hold up better when rates are rising, so adding on this pullback makes sense."
   },
   {
-    "id": "V-add",
+    "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "V sitting near its 52-week high with strong relative strength is acting like a quality compounder should \u2014 its pricing-power business model benefits from inflation, making it well-suited for the current environment."
+    "text": "Microsoft's 18% revenue growth, consistent earnings beats, and quality-compounder profile make it a strong candidate to add at current levels, as it's one of the few names that can grow through a tighter monetary environment."
+  },
+  {
+    "id": "GOOGL-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Google is down 16% and below its 50-day average, but as your largest position already, only add a small amount here \u2014 the bearish technicals mean you want to average in slowly rather than all at once."
   }
 ]
