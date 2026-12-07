@@ -3,42 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates to 3.75\u20134% with more hikes expected, CPI is running at 4.1%, and inflation is reaccelerating \u2014 this rising-rate environment puts serious pressure on growth stocks and high-PE names, so consider raising cash and tightening stops across the board."
+    "text": "The Fed just hiked rates to 3.75\u20134% with more increases expected, while November payrolls unexpectedly fell by 6,000 jobs \u2014 this combination of tightening into a weakening labor market raises the risk of a policy mistake that could hurt stocks, so keep cash available and be cautious with new positions."
   },
   {
-    "id": "IONQ-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "IONQ is a speculative quantum computing stock with no earnings, negative cash flow, and nearly 50% off its highs \u2014 in a rising-rate environment that punishes unprofitable companies, trim this to a small \"lottery ticket\" size or less."
+    "id": "IONQ-sell",
+    "action_type": "sell",
+    "priority": "critical",
+    "text": "IONQ is a speculative cash-burning quantum computing stock sitting 57% off its high with no earnings and negative free cash flow \u2014 in a rising-rate environment where the Fed is actively hiking, speculative names like this get punished hardest, so exit and redeploy into quality."
   },
   {
     "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX carries a PE of 50.6 with negative free cash flow and is already a tiny position \u2014 with rates heading higher, speculative holdings like this deserve even less capital, so trim or eliminate it."
+    "text": "SPCX carries a PE of 45 with negative free cash flow, meaning you're paying a steep premium for a company that isn't generating cash \u2014 with rates rising and growth slowing, trim this small position to reduce exposure to overvalued, unprofitable holdings."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Palantir's 56% revenue growth is impressive but a PE of 70.8 makes it extremely vulnerable in a rate-hiking cycle \u2014 consider trimming to lock in any gains and reduce your exposure to valuation compression risk."
+    "text": "Palantir's 56% revenue growth is impressive but a PE near 70 is extremely expensive heading into more rate hikes \u2014 trim some gains to lock in profits because high-multiple stocks tend to get hit hardest when borrowing costs rise."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe's PE of 7.9 and 11.6% free cash flow yield make it the best value in your portfolio \u2014 this kind of proven cash-generating business tends to hold up better when rates are rising, so adding on this pullback makes sense."
+    "text": "Adobe at a PE of just 8 with exceptional free cash flow looks like one of the best values in your portfolio \u2014 this is a profitable, cash-generating business trading at a discount where quality should hold up even if the economy softens."
   },
   {
     "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Microsoft's 18% revenue growth, consistent earnings beats, and quality-compounder profile make it a strong candidate to add at current levels, as it's one of the few names that can grow through a tighter monetary environment."
+    "text": "Microsoft at a PE of 18.6 with 18% revenue growth and strong free cash flow is a textbook quality compounder \u2014 adding here gives you defensive growth that can weather rate hikes better than most of your holdings."
+  },
+  {
+    "id": "NVDA-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "NVIDIA's PE of 8.4 with 65% revenue growth and consistent earnings beats is a rare combination \u2014 the stock being down 36% from its high creates an attractive entry point for a company with that kind of growth engine."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is down 16% and below its 50-day average, but as your largest position already, only add a small amount here \u2014 the bearish technicals mean you want to average in slowly rather than all at once."
+    "text": "Google is down nearly 16% but has solid 15% revenue growth and attractive fundamentals \u2014 adding gradually here makes sense as a high-quality name trading at a discount, though size modestly given the uncertain macro backdrop."
   }
 ]
