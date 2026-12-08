@@ -3,48 +3,36 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates to 3.75\u20134% with more increases expected, while November payrolls unexpectedly fell by 6,000 jobs \u2014 this combination of tightening into a weakening labor market raises the risk of a policy mistake that could hurt stocks, so keep cash available and be cautious with new positions."
+    "text": "Payrolls just went negative at -6,000 jobs while the Fed is hiking into weakness \u2014 rising rates plus a deteriorating labor market is a stagflationary setup that warrants reducing overall portfolio risk."
   },
   {
-    "id": "IONQ-sell",
-    "action_type": "sell",
-    "priority": "critical",
-    "text": "IONQ is a speculative cash-burning quantum computing stock sitting 57% off its high with no earnings and negative free cash flow \u2014 in a rising-rate environment where the Fed is actively hiking, speculative names like this get punished hardest, so exit and redeploy into quality."
+    "id": "IONQ-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "IONQ is an unprofitable, speculative quantum computing company with negative free cash flow and 11.4% short interest \u2014 trim this position to limit downside in a rising-rate environment that punishes speculative names hardest."
   },
   {
     "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX carries a PE of 45 with negative free cash flow, meaning you're paying a steep premium for a company that isn't generating cash \u2014 with rates rising and growth slowing, trim this small position to reduce exposure to overvalued, unprofitable holdings."
-  },
-  {
-    "id": "PLTR-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "Palantir's 56% revenue growth is impressive but a PE near 70 is extremely expensive heading into more rate hikes \u2014 trim some gains to lock in profits because high-multiple stocks tend to get hit hardest when borrowing costs rise."
+    "text": "SPCX carries a PE of 44 with negative free cash flow and insider selling \u2014 reduce this small position now since expensive, cash-burning holdings are the most vulnerable as the Fed keeps hiking."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe at a PE of just 8 with exceptional free cash flow looks like one of the best values in your portfolio \u2014 this is a profitable, cash-generating business trading at a discount where quality should hold up even if the economy softens."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft at a PE of 18.6 with 18% revenue growth and strong free cash flow is a textbook quality compounder \u2014 adding here gives you defensive growth that can weather rate hikes better than most of your holdings."
+    "text": "Adobe's PE of just 7.8 with nearly 12% free cash flow growth makes it one of the cheapest quality names you own \u2014 this pullback looks like a genuine value opportunity worth adding to gradually."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVIDIA's PE of 8.4 with 65% revenue growth and consistent earnings beats is a rare combination \u2014 the stock being down 36% from its high creates an attractive entry point for a company with that kind of growth engine."
+    "text": "NVIDIA trading at a PE under 8 with a consistent earnings beat streak and positive free cash flow growth represents real value for a dominant AI infrastructure company \u2014 worth adding on this weakness."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is down nearly 16% but has solid 15% revenue growth and attractive fundamentals \u2014 adding gradually here makes sense as a high-quality name trading at a discount, though size modestly given the uncertain macro backdrop."
+    "text": "Google is down 15% and sitting 28% below its high with a PE under 19 and strong fundamentals \u2014 that's a meaningful discount on a business with durable cash flows worth building into."
   }
 ]
