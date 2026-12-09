@@ -3,36 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "Payrolls just went negative at -6,000 jobs while the Fed is hiking into weakness \u2014 rising rates plus a deteriorating labor market is a stagflationary setup that warrants reducing overall portfolio risk."
-  },
-  {
-    "id": "IONQ-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "IONQ is an unprofitable, speculative quantum computing company with negative free cash flow and 11.4% short interest \u2014 trim this position to limit downside in a rising-rate environment that punishes speculative names hardest."
+    "text": "The Fed is expected to hike rates again with inflation running at 4.1%, while payrolls just went negative for the first time \u2014 this stagflationary mix of rising rates plus weakening jobs is a serious headwind for growth stocks, so keep cash available and avoid chasing dips."
   },
   {
     "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX carries a PE of 44 with negative free cash flow and insider selling \u2014 reduce this small position now since expensive, cash-burning holdings are the most vulnerable as the Fed keeps hiking."
+    "text": "SPCX has a bloated PE of 46, negative free cash flow, insider selling, and weak technicals \u2014 it's a tiny position not worth the risk, so trim it down or close it out entirely."
+  },
+  {
+    "id": "IONQ-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "IONQ is unprofitable, burning cash, and sitting 57% off its high \u2014 this is speculative exposure you should reduce while the macro backdrop is turning hostile with rate hikes resuming."
+  },
+  {
+    "id": "PLTR-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "Palantir's PE of 72.5 makes it extremely vulnerable in a rising-rate environment where the Fed is still hiking, so consider trimming to a size where the volatility won't hurt you."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe's PE of just 7.8 with nearly 12% free cash flow growth makes it one of the cheapest quality names you own \u2014 this pullback looks like a genuine value opportunity worth adding to gradually."
+    "text": "Adobe at a PE of just 8 with outstanding free cash flow looks genuinely undervalued for a dominant software franchise \u2014 worth adding in small increments on weakness."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVIDIA trading at a PE under 8 with a consistent earnings beat streak and positive free cash flow growth represents real value for a dominant AI infrastructure company \u2014 worth adding on this weakness."
+    "text": "Nvidia at a PE of 7.8 with a consistent earnings beat streak and strong free cash flow growth is one of the cheapest quality names in your portfolio, worth adding gradually."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Microsoft under a PE of 20 with strong free cash flow and cloud-AI dominance is a defensive way to stay invested in tech while the macro picture is uncertain."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is down 15% and sitting 28% below its high with a PE under 19 and strong fundamentals \u2014 that's a meaningful discount on a business with durable cash flows worth building into."
+    "text": "Google is down 17% and 29% off its highs, but as your largest position be disciplined about sizing \u2014 only add if you're comfortable with the concentration given the stagflationary macro risks."
   }
 ]
