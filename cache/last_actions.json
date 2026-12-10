@@ -3,48 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is expected to hike rates again with inflation running at 4.1%, while payrolls just went negative for the first time \u2014 this stagflationary mix of rising rates plus weakening jobs is a serious headwind for growth stocks, so keep cash available and avoid chasing dips."
+    "text": "The Fed just hiked rates to 4%-4.25% with two more hikes projected for 2027, while November payrolls went negative \u2014 this combination of tightening into a weakening labor market raises the risk of a policy mistake that could hurt stocks broadly, so consider holding extra cash and being very selective with new buys."
   },
   {
     "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX has a bloated PE of 46, negative free cash flow, insider selling, and weak technicals \u2014 it's a tiny position not worth the risk, so trim it down or close it out entirely."
+    "text": "SPCX is trading at a bloated 47x earnings with negative free cash flow and insider selling while sitting 35% below its high \u2014 this is a small position with deteriorating fundamentals, so trim it meaningfully or consider exiting entirely before it gets worse."
   },
   {
-    "id": "IONQ-trim",
-    "action_type": "trim",
+    "id": "PLTR-raise_stop",
+    "action_type": "raise_stop",
     "priority": "medium",
-    "text": "IONQ is unprofitable, burning cash, and sitting 57% off its high \u2014 this is speculative exposure you should reduce while the macro backdrop is turning hostile with rate hikes resuming."
-  },
-  {
-    "id": "PLTR-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "Palantir's PE of 72.5 makes it extremely vulnerable in a rising-rate environment where the Fed is still hiking, so consider trimming to a size where the volatility won't hurt you."
-  },
-  {
-    "id": "ADBE-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Adobe at a PE of just 8 with outstanding free cash flow looks genuinely undervalued for a dominant software franchise \u2014 worth adding in small increments on weakness."
+    "text": "Raise your PLTR stop from $108.43 to $177.08 \u2014 this locks in a much larger chunk of your gains on a stock trading at 74x earnings where any stumble could erase profits fast."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Nvidia at a PE of 7.8 with a consistent earnings beat streak and strong free cash flow growth is one of the cheapest quality names in your portfolio, worth adding gradually."
+    "text": "NVIDIA at just 8x earnings for the dominant AI chip company is genuinely rare \u2014 consider adding to your position on this pullback, though size it modestly given the tough macro backdrop of rising rates."
+  },
+  {
+    "id": "ADBE-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Adobe at 6.8x earnings with a 12.2% free cash flow yield is the cheapest cash-generating machine in your portfolio \u2014 this is a strong candidate to add to if you have capital available."
   },
   {
     "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Microsoft under a PE of 20 with strong free cash flow and cloud-AI dominance is a defensive way to stay invested in tech while the macro picture is uncertain."
+    "text": "Microsoft under 19x earnings with consistent earnings beats and strong free cash flow is a quality name you can build a bigger position in during this broad market weakness."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is down 17% and 29% off its highs, but as your largest position be disciplined about sizing \u2014 only add if you're comfortable with the concentration given the stagflationary macro risks."
+    "text": "Google at 18.3x earnings after a 30% decline from its high offers a genuinely attractive entry point for one of the most profitable businesses in the world \u2014 consider adding a small amount here."
   }
 ]
