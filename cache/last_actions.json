@@ -3,42 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates to 4%-4.25% with two more hikes projected for 2027, while November payrolls went negative \u2014 this combination of tightening into a weakening labor market raises the risk of a policy mistake that could hurt stocks broadly, so consider holding extra cash and being very selective with new buys."
+    "text": "The Fed just hiked rates to 4%-4.25% while payrolls went negative at -6,000 jobs \u2014 that's a central bank tightening into a weakening labor market, with VIX elevated at 26.23 and inflation stuck at 3.7%, meaning conditions are getting riskier for stocks and you should be cautious about adding new money right now."
   },
   {
     "id": "SPCX-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX is trading at a bloated 47x earnings with negative free cash flow and insider selling while sitting 35% below its high \u2014 this is a small position with deteriorating fundamentals, so trim it meaningfully or consider exiting entirely before it gets worse."
+    "text": "SPCX has a PE of 50.8 which means you're paying a huge price relative to its earnings, it's burning cash with negative free cash flow, insiders are selling their own shares, and it's down 34% from its high \u2014 in this tough macro environment, reducing this weak position makes sense."
   },
   {
-    "id": "PLTR-raise_stop",
-    "action_type": "raise_stop",
+    "id": "IONQ-trim",
+    "action_type": "trim",
     "priority": "medium",
-    "text": "Raise your PLTR stop from $108.43 to $177.08 \u2014 this locks in a much larger chunk of your gains on a stock trading at 74x earnings where any stumble could erase profits fast."
+    "text": "IONQ is a speculative bet that's down 58% from its high with negative earnings and no clear path to profitability, and with the Fed hiking rates into a slowing economy, the market is least forgiving of money-losing speculative names right now."
+  },
+  {
+    "id": "PLTR-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "Palantir's PE of 70.5 means you're paying an extreme premium for future growth, and with the Fed raising rates and signaling they'll stay high through 2027, those future earnings get less valuable \u2014 consider trimming to a smaller position size."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVIDIA at just 8x earnings for the dominant AI chip company is genuinely rare \u2014 consider adding to your position on this pullback, though size it modestly given the tough macro backdrop of rising rates."
+    "text": "NVIDIA at a PE of just 7.5 is remarkably cheap for a company dominating AI chips, and while it's down 20% for you and 47% from its high, the fundamental value here is strong enough to justify adding on this pullback if you can handle more near-term volatility."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe at 6.8x earnings with a 12.2% free cash flow yield is the cheapest cash-generating machine in your portfolio \u2014 this is a strong candidate to add to if you have capital available."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft under 19x earnings with consistent earnings beats and strong free cash flow is a quality name you can build a bigger position in during this broad market weakness."
+    "text": "Adobe is down 43% from its high with solid fundamentals, making it one of your more compelling opportunities \u2014 the business generates real cash flow and the beaten-down price gives you a better entry point for a quality software company."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google at 18.3x earnings after a 30% decline from its high offers a genuinely attractive entry point for one of the most profitable businesses in the world \u2014 consider adding a small amount here."
+    "text": "Google at a PE of 17.7 with strong free cash flow is reasonably priced for a dominant business, and being down 32% from its high gives you a chance to lower your average cost on a company with durable earnings power."
   }
 ]
