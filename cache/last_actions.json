@@ -3,42 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates to 4%-4.25% while payrolls went negative at -6,000 jobs \u2014 that's a central bank tightening into a weakening labor market, with VIX elevated at 26.23 and inflation stuck at 3.7%, meaning conditions are getting riskier for stocks and you should be cautious about adding new money right now."
+    "text": "The Fed just hiked rates to 4%-4.25% while the economy lost 6,000 jobs in November \u2014 this combination of tightening into weakness with inflation still at 3.7% significantly raises recession risk and warrants reducing exposure to speculative and high-PE holdings."
   },
   {
-    "id": "SPCX-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "SPCX has a PE of 50.8 which means you're paying a huge price relative to its earnings, it's burning cash with negative free cash flow, insiders are selling their own shares, and it's down 34% from its high \u2014 in this tough macro environment, reducing this weak position makes sense."
-  },
-  {
-    "id": "IONQ-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "IONQ is a speculative bet that's down 58% from its high with negative earnings and no clear path to profitability, and with the Fed hiking rates into a slowing economy, the market is least forgiving of money-losing speculative names right now."
+    "id": "IONQ-sell",
+    "action_type": "sell",
+    "priority": "critical",
+    "text": "IONQ is an unprofitable, cash-burning speculative stock down 15% and 60% off its high \u2014 with the Fed actively hiking into a weakening job market, this is exactly the kind of position that gets crushed further, so sell it now."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Palantir's PE of 70.5 means you're paying an extreme premium for future growth, and with the Fed raising rates and signaling they'll stay high through 2027, those future earnings get less valuable \u2014 consider trimming to a smaller position size."
+    "text": "Palantir's 70.7 PE demands enormous future growth that becomes much harder to deliver when the Fed is raising rates and jobs are shrinking, so trimming your position here reduces your exposure to the most vulnerable part of your portfolio."
   },
   {
-    "id": "NVDA-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "NVIDIA at a PE of just 7.5 is remarkably cheap for a company dominating AI chips, and while it's down 20% for you and 47% from its high, the fundamental value here is strong enough to justify adding on this pullback if you can handle more near-term volatility."
+    "id": "SPCX-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "SPCX carries a 49.7 PE with negative free cash flow and insider selling \u2014 even though it's in profit, locking in some gains on a fundamentally weak holding makes sense in this tightening environment."
+  },
+  {
+    "id": "AVGO-raise_stop",
+    "action_type": "raise_stop",
+    "priority": "medium",
+    "text": "Raise your Broadcom stop from $283.68 to $324.96 to lock in more of your gains and protect against downside if this macro environment deteriorates further."
+  },
+  {
+    "id": "UI-raise_stop",
+    "action_type": "raise_stop",
+    "priority": "medium",
+    "text": "Raise your Ubiquiti stop from $593.35 to $624.76 to tighten your safety net on a profitable position that also carries elevated 7.3% short interest."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe is down 43% from its high with solid fundamentals, making it one of your more compelling opportunities \u2014 the business generates real cash flow and the beaten-down price gives you a better entry point for a quality software company."
-  },
-  {
-    "id": "GOOGL-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Google at a PE of 17.7 with strong free cash flow is reasonably priced for a dominant business, and being down 32% from its high gives you a chance to lower your average cost on a company with durable earnings power."
+    "text": "Adobe at a 6.7 PE with a 12.2% free cash flow yield is genuinely cheap for a high-quality software company \u2014 this is the kind of cash-rich, profitable business that holds up best when the economy wobbles, so adding here makes sense."
   }
 ]
