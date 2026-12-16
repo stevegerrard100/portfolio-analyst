@@ -3,30 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates to 4%-4.25% while payrolls turned negative at -6,000 jobs \u2014 this is a toxic combination of tightening into a weakening labor market, with inflation still sticky at 3.7%, raising the risk of a policy mistake that tips the economy into recession."
+    "text": "The Fed is actively hiking rates to 4%-4.25% while payrolls just went negative for the first time \u2014 this combination of tightening into a weakening labor market raises recession risk, and with VIX at 24.61 approaching the 25 danger zone, be prepared to get more defensive."
   },
   {
-    "id": "IONQ-sell",
-    "action_type": "sell",
-    "priority": "critical",
-    "text": "Sell IONQ now \u2014 it's a speculative stock with no earnings, negative free cash flow, and no fundamental support, making it the most vulnerable holding in your portfolio during a rate-hiking cycle."
-  },
-  {
-    "id": "SPCX-trim",
+    "id": "NOW-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Trim SPCX while you still have a profit \u2014 a PE of 53.6 with negative free cash flow and insider selling makes this a fragile holding that could unravel quickly if markets turn more defensive."
+    "text": "ServiceNow is your weakest relative performer at -51.4 relative strength and down 26% \u2014 that level of underperformance in a tightening cycle suggests big money is rotating away, so reduce your exposure to limit further damage."
   },
   {
-    "id": "KO-raise_stop",
-    "action_type": "raise_stop",
+    "id": "NVDA-trim",
+    "action_type": "trim",
     "priority": "medium",
-    "text": "Raise your KO stop from $79.32 to $83.29 to lock in more of your gains on this defensive winner while giving it enough room to handle normal pullbacks."
+    "text": "NVIDIA down 22.8% with weak relative strength of -33.6 means the stock is in a clear downtrend despite cheap valuation \u2014 trim some to manage risk and free up cash to add back at a better technical setup."
+  },
+  {
+    "id": "PLTR-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "Palantir's PE of nearly 70 makes it extremely vulnerable in a rate-hiking environment where expensive growth stocks get repriced lower \u2014 reduce your position size to match the elevated risk."
+  },
+  {
+    "id": "HOOD-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "Robinhood has the worst relative strength in your portfolio at -46.6 and is a speculative fintech that tends to suffer most when rates rise and risk appetite shrinks \u2014 lighten up before this gets worse."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe is worth adding to here \u2014 it's only down 11% with strong fundamentals, making it one of the better risk-reward setups in your portfolio during a market where most tech names are down 20-50%."
+    "text": "Adobe has an ADD signal with a PE of just 6.4 and outstanding fundamentals \u2014 in a market punishing expensive names, this quality company at a bargain valuation is your best opportunity to put money to work."
+  },
+  {
+    "id": "MRVL-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Marvell's relative strength of 70.1 is the strongest in your portfolio by far, meaning big institutions are accumulating \u2014 consider adding on a pullback toward the 50-day average as a sign of healthy consolidation."
   }
 ]
