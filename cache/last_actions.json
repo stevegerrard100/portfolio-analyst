@@ -3,36 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates again to 4%-4.25% while payrolls turned negative at -6,000 jobs \u2014 this is a classic late-cycle squeeze where the economy is weakening but inflation at 3.1% is keeping rates high, meaning stocks with stretched valuations face serious headwinds."
-  },
-  {
-    "id": "MRVL-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "Marvell is flashing REDUCE \u2014 despite strong relative strength, it's below its moving averages with deteriorating signals across the board, so consider trimming your position to lock in what you can before further weakness."
-  },
-  {
-    "id": "PLTR-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "Palantir at 72 times earnings with a bearish MACD signal is extremely vulnerable in a rising-rate environment \u2014 consider trimming this position because that valuation leaves no margin for error if growth slows."
+    "text": "The Fed is actively hiking rates into slowing employment \u2014 payrolls just went negative for the first time while inflation sits stubbornly at 3.7%, creating a stagflationary setup that pressures stock valuations across the board."
   },
   {
     "id": "IONQ-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IonQ is a speculative, cash-burning quantum computing bet that's already down 12% \u2014 in a tightening rate environment that punishes unprofitable companies hardest, consider reducing your exposure here."
+    "text": "IONQ is burning cash with no earnings and negative free cash flow \u2014 in a rising-rate environment where speculative names get punished hardest, reduce this position to limit downside risk."
   },
   {
-    "id": "SPCX-raise_stop",
-    "action_type": "raise_stop",
+    "id": "PLTR-trim",
+    "action_type": "trim",
     "priority": "medium",
-    "text": "Raise your SPCX stop from $103.82 to $138.78 to protect the gains you've built in this position while still giving it room to run."
+    "text": "PLTR's PE of 76 makes it extremely vulnerable to multiple compression as rates keep climbing, so trimming some gains here protects you if the market reprices expensive growth stocks."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe at just 6.5 times earnings with strong free cash flow is the standout value opportunity in your portfolio \u2014 this profitable, cash-generating business looks meaningfully underpriced and worth adding to on this pullback."
+    "text": "ADBE at a PE of 6.6 with 10.5% revenue growth and strong free cash flow is genuinely cheap \u2014 this is one of the rare quality names where the valuation gives you a real margin of safety even in a tough macro."
+  },
+  {
+    "id": "NVDA-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "NVDA with a PE of 8.3 and 66% revenue growth in the middle of an AI investment surge that's driving US GDP higher is a compelling combination worth adding to on this pullback."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "MSFT at a PE of 18 with 18% revenue growth and a consistent beat streak is trading at a historical discount \u2014 this is the kind of defensive quality you want more of when the economy is slowing."
+  },
+  {
+    "id": "GOOGL-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "GOOGL is down nearly 20% and 30% off highs but the fundamentals don't justify that level of punishment \u2014 adding here gives you a better average cost on a name with durable earnings power."
   }
 ]
