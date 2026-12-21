@@ -3,42 +3,36 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates into slowing employment \u2014 payrolls just went negative for the first time while inflation sits stubbornly at 3.7%, creating a stagflationary setup that pressures stock valuations across the board."
+    "text": "The Fed is actively hiking rates into a weakening labor market \u2014 November payrolls went negative, core CPI is stuck at 3.5%, and a second rate hike is expected in December, which creates a real risk of a policy-driven slowdown hitting your portfolio."
   },
   {
-    "id": "IONQ-trim",
+    "id": "MRVL-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IONQ is burning cash with no earnings and negative free cash flow \u2014 in a rising-rate environment where speculative names get punished hardest, reduce this position to limit downside risk."
-  },
-  {
-    "id": "PLTR-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "PLTR's PE of 76 makes it extremely vulnerable to multiple compression as rates keep climbing, so trimming some gains here protects you if the market reprices expensive growth stocks."
-  },
-  {
-    "id": "ADBE-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "ADBE at a PE of 6.6 with 10.5% revenue growth and strong free cash flow is genuinely cheap \u2014 this is one of the rare quality names where the valuation gives you a real margin of safety even in a tough macro."
+    "text": "Marvell's relative strength score of 93 says it's run too far too fast while simultaneously showing negative free cash flow \u2014 trim some gains before the stock corrects back toward reality."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVDA with a PE of 8.3 and 66% revenue growth in the middle of an AI investment surge that's driving US GDP higher is a compelling combination worth adding to on this pullback."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "MSFT at a PE of 18 with 18% revenue growth and a consistent beat streak is trading at a historical discount \u2014 this is the kind of defensive quality you want more of when the economy is slowing."
+    "text": "NVIDIA at a PE of 8.5 with 65.5% revenue growth is a rare disconnect between price and fundamentals \u2014 this pullback in the best AI chipmaker is worth adding to gradually."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "GOOGL is down nearly 20% and 30% off highs but the fundamentals don't justify that level of punishment \u2014 adding here gives you a better average cost on a name with durable earnings power."
+    "text": "Google down nearly 30% from its high with 15% revenue growth and a dominant market position looks like the market is overreacting \u2014 consider adding at these levels."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Microsoft 18.5% off its high is unusual for a business with 18% revenue growth and unmatched recurring cloud income \u2014 this dip is a chance to build your position in one of the steadiest growers you own."
+  },
+  {
+    "id": "ADBE-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Adobe down 42.6% from its high with exceptional 12.3% free cash flow yield and steady 10.5% revenue growth looks like the market has overcorrected \u2014 worth adding in small increments given the macro uncertainty."
   }
 ]
