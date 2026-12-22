@@ -3,36 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates into a weakening labor market \u2014 November payrolls went negative, core CPI is stuck at 3.5%, and a second rate hike is expected in December, which creates a real risk of a policy-driven slowdown hitting your portfolio."
+    "text": "The Fed is actively hiking rates into weakening employment \u2014 payrolls just missed by 96,000 jobs \u2014 while inflation stays stuck at 3.7%, creating a stagflation-lite setup that puts pressure on growth stocks and high-valuation names across your portfolio."
   },
   {
-    "id": "MRVL-trim",
+    "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Marvell's relative strength score of 93 says it's run too far too fast while simultaneously showing negative free cash flow \u2014 trim some gains before the stock corrects back toward reality."
+    "text": "Palantir's PE of 81 is the most expensive valuation in your portfolio, and with the Fed hiking into economic weakness, that premium is vulnerable to a sharp repricing even though revenue growth is strong."
   },
   {
-    "id": "NVDA-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "NVIDIA at a PE of 8.5 with 65.5% revenue growth is a rare disconnect between price and fundamentals \u2014 this pullback in the best AI chipmaker is worth adding to gradually."
-  },
-  {
-    "id": "GOOGL-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Google down nearly 30% from its high with 15% revenue growth and a dominant market position looks like the market is overreacting \u2014 consider adding at these levels."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft 18.5% off its high is unusual for a business with 18% revenue growth and unmatched recurring cloud income \u2014 this dip is a chance to build your position in one of the steadiest growers you own."
+    "id": "IONQ-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "IONQ is a speculative cash-burning name with no earnings and 12.8% short interest \u2014 in a rising-rate environment with deteriorating employment, this is the type of position you want smaller, not larger."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe down 42.6% from its high with exceptional 12.3% free cash flow yield and steady 10.5% revenue growth looks like the market has overcorrected \u2014 worth adding in small increments given the macro uncertainty."
+    "text": "Adobe at a PE of 6.6 with strong free cash flow and down 43% from highs is your most compelling value opportunity \u2014 this is a profitable, cash-generating business trading at a deep discount to its quality."
+  },
+  {
+    "id": "NVDA-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "NVIDIA with a PE of 8.5 and 65% revenue growth looks mispriced relative to its earnings power, and the AI investment boom driving Q3's 4.3% GDP growth directly benefits this business."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Microsoft at a PE of 19 with consistent free cash flow and a beat streak is the kind of fortress balance sheet you want to lean into when the economy is sending mixed signals."
+  },
+  {
+    "id": "GOOGL-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Google down 28% from its high with solid fundamentals deserves a small add here \u2014 the valuation has gotten more attractive even though the macro backdrop calls for measured position sizing rather than aggressive buying."
   }
 ]
