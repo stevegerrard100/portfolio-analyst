@@ -3,42 +3,42 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates into weakening employment \u2014 payrolls just missed by 96,000 jobs \u2014 while inflation stays stuck at 3.7%, creating a stagflation-lite setup that puts pressure on growth stocks and high-valuation names across your portfolio."
+    "text": "The Fed is actively hiking rates into a weakening labor market \u2014 payrolls just went negative at -6,000 jobs while rates rose to 4.00\u20134.25% with more hikes projected \u2014 this tightening-into-slowdown combination raises recession risk and means you should be cautious about adding new money until the picture clarifies."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Palantir's PE of 81 is the most expensive valuation in your portfolio, and with the Fed hiking into economic weakness, that premium is vulnerable to a sharp repricing even though revenue growth is strong."
+    "text": "Palantir at 81 times earnings is priced for flawless execution, and with rates rising and growth stocks under pressure, the risk of a sharp correction is elevated \u2014 consider trimming some gains to reduce your exposure to this valuation risk."
   },
   {
     "id": "IONQ-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IONQ is a speculative cash-burning name with no earnings and 12.8% short interest \u2014 in a rising-rate environment with deteriorating employment, this is the type of position you want smaller, not larger."
+    "text": "IONQ has no earnings, is burning cash, and 200% revenue growth off a tiny base won't protect it in a rising-rate environment where speculative names get punished hardest \u2014 consider reducing this position to a size you're comfortable losing."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe at a PE of 6.6 with strong free cash flow and down 43% from highs is your most compelling value opportunity \u2014 this is a profitable, cash-generating business trading at a deep discount to its quality."
+    "text": "Adobe at a PE of just 6.7 with a 12.3% free cash flow yield is a proven cash-generating business trading at a steep discount \u2014 this looks like a genuine bargain worth adding to if you can handle near-term volatility."
   },
   {
     "id": "NVDA-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVIDIA with a PE of 8.5 and 65% revenue growth looks mispriced relative to its earnings power, and the AI investment boom driving Q3's 4.3% GDP growth directly benefits this business."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft at a PE of 19 with consistent free cash flow and a beat streak is the kind of fortress balance sheet you want to lean into when the economy is sending mixed signals."
+    "text": "NVIDIA at a PE of 8.1 with 65.5% revenue growth is an extraordinary combination for the company powering the entire AI infrastructure buildout \u2014 adding here makes sense for patient investors, though be aware rising rates could keep a lid on the stock short-term."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google down 28% from its high with solid fundamentals deserves a small add here \u2014 the valuation has gotten more attractive even though the macro backdrop calls for measured position sizing rather than aggressive buying."
+    "text": "Google down 15% with a PE under 19 and 15% revenue growth means you're getting a dominant advertising and cloud business at a meaningful discount \u2014 worth adding gradually at these levels."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Microsoft's MACD is turning bullish near a potential bottom, and as a steady compounder with deep AI integration across its products, adding on this dip positions you well for the next move higher."
   }
 ]
