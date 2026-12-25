@@ -3,48 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates into a weakening labor market \u2014 November payrolls went negative while a December hike is expected \u2014 this combination of tightening into slowing growth raises recession risk and could pressure your growth holdings significantly."
-  },
-  {
-    "id": "IONQ-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "IONQ is a speculative quantum computing name with no profits, negative free cash flow, and no clear path to earnings \u2014 in a rising-rate environment where the cost of holding unprofitable companies goes up, consider trimming to reduce risk."
+    "text": "The Fed just hiked rates to 4%\u20134.25% with more hikes expected while November payrolls shockingly fell 6,000 jobs \u2014 this combination of tightening into a weakening labor market raises the risk of a policy mistake that could hurt stocks, so consider holding extra cash and being selective with new additions."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "PLTR is sitting just 0.6% from its all-time high with a +20% gain, and with rates rising into economic weakness, locking in some profit on this extended name makes sense before momentum potentially fades."
+    "text": "Palantir is near its all-time high but trading at 82 times earnings \u2014 that's a sky-high price tag that leaves very little room for error, so consider trimming some shares to lock in gains before any stumble."
   },
   {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "MSFT is a high-quality compounder with 18% revenue growth and a reasonable PE of 19, and its strong free cash flow gives it resilience even if the economy softens \u2014 worth adding on any dips."
+    "id": "IONQ-trim",
+    "action_type": "trim",
+    "priority": "medium",
+    "text": "IonQ is a money-losing speculative position sitting 57% below its high with no earnings to support it \u2014 in a rising-rate environment where the Fed is still hiking, unprofitable stocks get punished hardest, so consider reducing your exposure."
+  },
+  {
+    "id": "V-raise_stop",
+    "action_type": "raise_stop",
+    "priority": "medium",
+    "text": "Visa is at its 52-week high with strong momentum, so raise your stop from $345.18 to $416.98 to protect a much larger chunk of your gains while still giving the stock room to run."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "ADBE at a PE of just 6.7 with steady 10.5% revenue growth looks like the most undervalued quality name in your portfolio \u2014 this is a rare chance to add to a proven cash-flow machine at a discount."
+    "text": "Adobe at a PE of 6.8 with a 12% free cash flow yield is genuinely cheap for a dominant software company \u2014 this looks like the market is mispricing quality, making it worth adding shares at these levels."
   },
   {
-    "id": "NVDA-add",
+    "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "NVDA's 65.5% revenue growth and PE of just 8.5 combined with consistent earnings beats make it compelling even in a tightening cycle \u2014 the AI spending tailwind remains real, so adding here is reasonable."
+    "text": "Microsoft is essentially flat for you and sitting 16% below its high with its momentum indicator turning bullish \u2014 this is one of the strongest businesses in the world at a reasonable entry point, worth adding to gradually."
   },
   {
     "id": "GOOGL-add",
     "action_type": "add",
     "priority": "low",
-    "text": "GOOGL is 28% off its high and down nearly 15% in your portfolio, but at this discount the long-term value case strengthens \u2014 adding gradually makes sense if you believe in the business through a choppy cycle."
+    "text": "Google is down 27% from its high but technicals are starting to turn positive \u2014 for a company of this quality, that kind of discount is worth adding to as the recovery builds."
   },
   {
     "id": "V-add",
     "action_type": "add",
     "priority": "low",
-    "text": "V is showing strong momentum near its 52-week high with bullish technicals and relative strength of 16.3 \u2014 Visa's defensive cash-flow profile makes it one of the safer adds in an uncertain macro backdrop."
+    "text": "Visa is breaking to new 52-week highs with strong momentum and a bullish trend signal \u2014 this is exactly the kind of quality name worth adding to on strength."
   }
 ]
