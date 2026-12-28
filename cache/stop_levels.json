@@ -202,5 +202,9 @@
   "HOOD": {
     "level": 59.7452,
     "prev_level": null
+  },
+  "UBNT": {
+    "level": 655.2079,
+    "prev_level": null
   }
 }
