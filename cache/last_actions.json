@@ -3,48 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates with CPI stuck at 3.7% while payrolls just turned negative for the first time \u2014 this combination of tightening into a weakening labor market raises the risk of a policy mistake that could hurt stocks broadly."
-  },
-  {
-    "id": "MRVL-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "Marvell has the highest relative strength score in your portfolio yet is nearly 50% off its high and below its 50-day moving average \u2014 that disconnect signals distribution (big investors selling), so trim to reduce your exposure before it falls further."
+    "text": "The Fed is actively hiking rates into a weakening labor market \u2014 November payrolls surprised with a 6,000 job loss versus 90,000 expected \u2014 and inflation remains sticky at 3.7%, meaning the squeeze on corporate earnings and stock valuations could intensify if this tightening continues."
   },
   {
     "id": "IONQ-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IONQ is a speculative stock with no earnings and negative cash flow, and in a rising-rate environment where the Fed is still hiking, money-losing companies get punished hardest \u2014 reduce this position to limit downside risk."
+    "text": "IONQ is a speculative quantum computing stock with no earnings, negative free cash flow, and sitting 60% off its high \u2014 consider trimming to reduce your exposure to a name that could fall much further if risk appetite fades in this tightening environment."
   },
   {
     "id": "PLTR-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Palantir is near its all-time high but at a PE of 81 \u2014 meaning you're paying 81 years of current earnings \u2014 which makes it extremely vulnerable to any growth disappointment in a tightening environment, so consider taking some profit."
+    "text": "Palantir is trading at a sky-high valuation near its all-time high, which sounds great until you realize that in a rising-rate world, richly priced stocks tend to get hit hardest on any pullback \u2014 consider trimming some gains while they're still there."
   },
   {
-    "id": "ADBE-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Adobe has a PE of just 6.8 with over 10% revenue growth, making it one of the cheapest quality names in your portfolio \u2014 this looks like a genuine bargain worth adding to on this pullback."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft combines a reasonable PE of 19.2 with nearly 18% revenue growth and consistent earnings beats \u2014 that's the kind of quality-at-a-fair-price stock that holds up best when the economy gets rocky."
-  },
-  {
-    "id": "GOOGL-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Google is down 27% from its highs but showing bullish momentum signals with price reclaiming its 50-day average \u2014 this suggests the worst of the selloff may be over and it's worth adding at these lower prices."
+    "id": "UI-raise_stop",
+    "action_type": "raise_stop",
+    "priority": "medium",
+    "text": "Raise your stop on UI from $624.76 to $660.09 to lock in more of your gains while still giving the stock room to move."
   },
   {
     "id": "V-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Visa is sitting at its 52-week high with strong bullish momentum \u2014 in an uncertain macro environment, a dominant payments company with pricing power is one of the safer places to add money."
+    "text": "Visa is sitting right at its all-time high with exceptional momentum and a bulletproof business model \u2014 this is the kind of quality name worth adding to gradually, especially when the market environment favors companies with pricing power and strong cash flow."
+  },
+  {
+    "id": "MSFT-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Microsoft's 18% revenue growth, strong free cash flow, and consistent earnings beats make it one of the safest places to put money to work \u2014 adding here makes sense as a core holding you can rely on through volatility."
+  },
+  {
+    "id": "ADBE-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Adobe is 41% off its high with solid fundamentals underneath the surface, meaning you're getting a quality business at a meaningful discount \u2014 adding a small amount here positions you for recovery while the price is beaten down."
+  },
+  {
+    "id": "GOOGL-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Google is your biggest loser and the chart is weak below its 50-day average, but if you still believe in the long-term thesis, adding a small amount at these depressed levels lowers your average cost \u2014 just size it small given the technical weakness."
   }
 ]
