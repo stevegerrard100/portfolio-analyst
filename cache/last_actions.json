@@ -3,48 +3,48 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed is actively hiking rates into a weakening labor market \u2014 November payrolls surprised with a 6,000 job loss versus 90,000 expected \u2014 and inflation remains sticky at 3.7%, meaning the squeeze on corporate earnings and stock valuations could intensify if this tightening continues."
+    "text": "The Fed just hiked rates to 4.00%\u20134.25% with projections for further tightening to 4.6% while payrolls unexpectedly turned negative and CPI remains sticky at 3.7% \u2014 this stagflationary mix of rising rates, weakening jobs, and persistent inflation means you should be cautious about adding new risk right now."
   },
   {
-    "id": "IONQ-trim",
+    "id": "IONQ-sell",
+    "action_type": "sell",
+    "priority": "high",
+    "text": "IONQ has no profits, is burning cash, and sits 55% below its high \u2014 this is a speculative position with a broken thesis in a tightening rate environment that punishes unprofitable companies hardest, so exit and redeploy the capital."
+  },
+  {
+    "id": "NOW-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "IONQ is a speculative quantum computing stock with no earnings, negative free cash flow, and sitting 60% off its high \u2014 consider trimming to reduce your exposure to a name that could fall much further if risk appetite fades in this tightening environment."
+    "text": "ServiceNow is down 23% with a relative strength score of -50 and nearly 50% off its highs, meaning the trend is clearly broken and you should reduce your position size to limit further damage while keeping a small stake if you believe in the long-term story."
   },
   {
-    "id": "PLTR-trim",
+    "id": "GOOGL-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Palantir is trading at a sky-high valuation near its all-time high, which sounds great until you realize that in a rising-rate world, richly priced stocks tend to get hit hardest on any pullback \u2014 consider trimming some gains while they're still there."
+    "text": "Google is down 16% with weak relative strength and trading below its 50-day moving average \u2014 as your most concerning large position, trim it to a size where the loss won't keep you up at night, especially with macro headwinds building."
   },
   {
-    "id": "UI-raise_stop",
-    "action_type": "raise_stop",
+    "id": "SPCX-trim",
+    "action_type": "trim",
     "priority": "medium",
-    "text": "Raise your stop on UI from $624.76 to $660.09 to lock in more of your gains while still giving the stock room to move."
-  },
-  {
-    "id": "V-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Visa is sitting right at its all-time high with exceptional momentum and a bulletproof business model \u2014 this is the kind of quality name worth adding to gradually, especially when the market environment favors companies with pricing power and strong cash flow."
-  },
-  {
-    "id": "MSFT-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Microsoft's 18% revenue growth, strong free cash flow, and consistent earnings beats make it one of the safest places to put money to work \u2014 adding here makes sense as a core holding you can rely on through volatility."
+    "text": "SPCX carries a PE of 46 with slightly negative free cash flow and insider selling \u2014 that premium valuation is hard to justify when the Fed is actively raising rates, so reduce your exposure here."
   },
   {
     "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Adobe is 41% off its high with solid fundamentals underneath the surface, meaning you're getting a quality business at a meaningful discount \u2014 adding a small amount here positions you for recovery while the price is beaten down."
+    "text": "Adobe looks like your best value opportunity with a PE of just 6.7 and 10.5% revenue growth \u2014 if you have cash to put to work defensively, a small add into this profitable, cash-generating business at a discount makes sense."
   },
   {
-    "id": "GOOGL-add",
+    "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Google is your biggest loser and the chart is weak below its 50-day average, but if you still believe in the long-term thesis, adding a small amount at these depressed levels lowers your average cost \u2014 just size it small given the technical weakness."
+    "text": "Microsoft's 18% revenue growth, earnings beat streak, and strong free cash flow make it one of your most reliable holdings, so adding a small amount on this pullback is reasonable given its quality."
+  },
+  {
+    "id": "V-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "Visa is trading near its all-time high with a relative strength of 19.3 and bullish momentum \u2014 in an uncertain macro environment, leaning into what's working and showing leadership is a sound move, so a small add is warranted."
   }
 ]
