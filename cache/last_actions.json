@@ -3,48 +3,36 @@
     "id": "MACRO-danger",
     "action_type": "danger",
     "priority": "high",
-    "text": "The Fed just hiked rates to 4.00%\u20134.25% with projections for further tightening to 4.6% while payrolls unexpectedly turned negative and CPI remains sticky at 3.7% \u2014 this stagflationary mix of rising rates, weakening jobs, and persistent inflation means you should be cautious about adding new risk right now."
-  },
-  {
-    "id": "IONQ-sell",
-    "action_type": "sell",
-    "priority": "high",
-    "text": "IONQ has no profits, is burning cash, and sits 55% below its high \u2014 this is a speculative position with a broken thesis in a tightening rate environment that punishes unprofitable companies hardest, so exit and redeploy the capital."
-  },
-  {
-    "id": "NOW-trim",
-    "action_type": "trim",
-    "priority": "medium",
-    "text": "ServiceNow is down 23% with a relative strength score of -50 and nearly 50% off its highs, meaning the trend is clearly broken and you should reduce your position size to limit further damage while keeping a small stake if you believe in the long-term story."
+    "text": "The Fed is hiking rates into weakening jobs data \u2014 November payrolls unexpectedly lost 6,000 jobs while inflation remains sticky at 3.7% \u2014 this combination of tightening policy and softening employment raises the risk of a policy mistake that could hurt stocks broadly."
   },
   {
     "id": "GOOGL-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "Google is down 16% with weak relative strength and trading below its 50-day moving average \u2014 as your most concerning large position, trim it to a size where the loss won't keep you up at night, especially with macro headwinds building."
+    "text": "GOOGL is your most oversized holding, down 18% with weak momentum and 30% off its high \u2014 even though it's flagged as an add candidate, reduce your position size first because being overweight a falling stock compounds your losses."
   },
   {
-    "id": "SPCX-trim",
+    "id": "IONQ-trim",
     "action_type": "trim",
     "priority": "medium",
-    "text": "SPCX carries a PE of 46 with slightly negative free cash flow and insider selling \u2014 that premium valuation is hard to justify when the Fed is actively raising rates, so reduce your exposure here."
-  },
-  {
-    "id": "ADBE-add",
-    "action_type": "add",
-    "priority": "low",
-    "text": "Adobe looks like your best value opportunity with a PE of just 6.7 and 10.5% revenue growth \u2014 if you have cash to put to work defensively, a small add into this profitable, cash-generating business at a discount makes sense."
+    "text": "IONQ has no earnings, is 53% off its high with extreme volatility \u2014 this is the highest-risk position in your portfolio and trimming here frees up capital for stronger opportunities while limiting downside."
   },
   {
     "id": "MSFT-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Microsoft's 18% revenue growth, earnings beat streak, and strong free cash flow make it one of your most reliable holdings, so adding a small amount on this pullback is reasonable given its quality."
+    "text": "MSFT down just 3% and 17% off its high is one of the most resilient names in your portfolio \u2014 its quality and stability make it a smart place to add during broad weakness."
   },
   {
-    "id": "V-add",
+    "id": "ADBE-add",
     "action_type": "add",
     "priority": "low",
-    "text": "Visa is trading near its all-time high with a relative strength of 19.3 and bullish momentum \u2014 in an uncertain macro environment, leaning into what's working and showing leadership is a sound move, so a small add is warranted."
+    "text": "ADBE trades at a PE of just 6.6 with 12.5% free cash flow growth, making it the cheapest stock in your portfolio \u2014 the 20% decline and 36% drawdown from highs suggest the market is mispricing a strong business."
+  },
+  {
+    "id": "NVDA-add",
+    "action_type": "add",
+    "priority": "low",
+    "text": "NVDA's 65% revenue growth and positive free cash flow are best-in-class fundamentals, and the 43% drawdown from highs gives you a much better entry price on a business still leading the AI buildout."
   }
 ]
